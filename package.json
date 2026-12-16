@@ -1,0 +1,14 @@
+{
+  "name": "assignment1-saparkhan",
+  "version": "1.0.0",
+  "description": "Server-Side Programming Fundamentals with Node.js - Expenses API",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Saparkhan Damiruly Shyngyskhan",
+  "license": "ISC"
+}
